@@ -22,16 +22,18 @@ The data source can be downloaded as CSV here: [PLZO_CSV_WGS84.zip][5]
 Add this line to your application's Gemfile:
 
 ```ruby
-gem 'swiss_village_directory'
+gem 'swiss-village-directory'
 ```
 
 And then execute:
-
-    $ bundle
+```shell
+bundle install
+```
 
 Or install it yourself as:
-
-    $ gem install swiss_village_directory
+```shell
+gem install swiss-village-directory
+```
 
 ## Usage
 
